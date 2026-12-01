@@ -1,0 +1,35 @@
+﻿{
+    "recordedAt":  "2026-12-01T20:42:04.0754517+08:00",
+    "integratedBuild":  {
+                            "startedAt":  "2026-12-01T20:35:53.0803309+08:00",
+                            "finishedAt":  "2026-12-01T20:38:30.3688922+08:00",
+                            "exitCode":  0,
+                            "fqbn":  "realtek:AmebaPro2:Ameba_AMB82-MINI",
+                            "boardOptions":  "01_AutoUploadMode=Disable,02_UploadBaudrate=2M,03_EraseFlash=Disable,04_CameraOption=f37,05_FCSMode=Disable,06_LoadNNModelSource=flash,07_SHOWNNLOGS=Disable,08_OTAMode=Disable,09_StdLibInit=Enable",
+                            "sketchSHA256":  "D256B611FFF01F582BC4E81F03E1D6AC101BF3DF1AA4914E3506A61A582FAA99",
+                            "modelsVerified":  true,
+                            "globalManifestUnchanged":  true,
+                            "log":  "C:\\Users\\vow19\\Documents\\Arduino\\hw2\\.amb82\\intrusion-logs\\compile-20261201-203553.log"
+                        },
+    "standaloneBuild":  {
+                            "sketchSHA256":  "001F495E62FCADB2DDA3CE6FC4B94688A89D57112F33364457ABDC015D7D1D19",
+                            "exitCode":  0,
+                            "compiledAt":  "2026-12-01T20:40:06.2796853+08:00",
+                            "uploaded":  false
+                        },
+    "sourceHashes":  {
+                         "UltrasonicSensor.h":  "350B8F7E73DAE01FC64D2ABCBEBB89D0FCF61F405631D06CAB2717B91B223D4C",
+                         "WebPreview.cpp":  "9D47BB28807E4B46E8A71089C3C3CEA09D5A0507B8322136DF6FE519FA4351D9",
+                         "WebPage.h":  "BD394087551B39411A170A1F0D3F13C7EE714BAEDF2B3747DFB2FA7F9E0BE0FB",
+                         "IntrusionAlertPrototype.ino":  "D256B611FFF01F582BC4E81F03E1D6AC101BF3DF1AA4914E3506A61A582FAA99",
+                         "UltrasonicReading.h":  "A5D2754B162A2006C12543B49F13D383B0FF9474492A15C3DDC347AAC7EDAF81",
+                         "examples\\UltrasonicDistanceCheck\\UltrasonicDistanceCheck.ino":  "001F495E62FCADB2DDA3CE6FC4B94688A89D57112F33364457ABDC015D7D1D19",
+                         "WebPreview.h":  "8EEA2F9E98D70B0F584C5AE73CAB02EC260CB34BD179574400B69606BFC2153C"
+                     },
+    "logicTests":  "22 existing cases passed",
+    "distanceTests":  "conversion, timeout, bounds, expiry, recovery, millis wrap passed",
+    "webTests":  "existing cases plus independent distance, expiry, invalid, recovery, pause, disconnect passed",
+    "uploaded":  false,
+    "hardwareTested":  false,
+    "report":  "docs/FINAL_PROGRESS_REPORT.md"
+}

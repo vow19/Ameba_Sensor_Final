@@ -1,0 +1,13 @@
+{
+    "recordedAt":  "2026-12-01T22:30:47.7502786+08:00",
+    "sketch":  "C:\\Users\\vow19\\Documents\\Arduino\\hw4\\IntrusionAlertPrototype\\IntrusionAlertPrototype.ino",
+    "sketchSHA256":  "8334A4C87D8BEAE91B16F2CDEFA5FDAA34B615CA2A7A256539660141F9B82B7E",
+    "configuration":  "Wi-Fi credentials in main ino; legacy headers disabled",
+    "buildExitCode":  0,
+    "programBytes":  9580544,
+    "core":  "4.0.9-build20250805",
+    "buildLog":  "C:\\Users\\vow19\\Documents\\Arduino\\hw2\\.amb82\\intrusion-logs\\compile-20261201-222648.log",
+    "uploadedByAssistant":  false,
+    "hardwareConnectionVerified":  false,
+    "note":  "Compile completed successfully after Wi-Fi merge; earlier ultrasonic tests are recorded separately."
+}

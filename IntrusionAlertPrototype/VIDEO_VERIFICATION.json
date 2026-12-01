@@ -1,0 +1,27 @@
+{
+    "video":  "evidence/2026-12-01 22-58-15.mp4",
+    "sha256":  "6F7065D963B80C376B58794261B4EBD61B722F77FC4BDBF8A496237770373AC5",
+    "durationSeconds":  49.61,
+    "resolution":  "1280x720",
+    "review":  "Sampled frames; audio not analyzed",
+    "observed":  [
+                     "RTSP playback",
+                     "person boxes",
+                     "SAFE/WARNING transitions",
+                     "event counter 1 to 4",
+                     "surface distance and invalid display"
+                 ],
+    "notVerified":  [
+                        "distance accuracy",
+                        "echo target identity",
+                        "physical LED",
+                        "audio alarm",
+                        "long-run reliability",
+                        "firmware hash identity"
+                    ],
+    "codeChange":  "Web distance explanatory text only; detection logic unchanged",
+    "webRegressionTests":  "Passed after explanatory-text update",
+    "currentWebPageSHA256":  "A15B2AB073DFCDFA6A08867A52EB33D82382FE9642D30BA251762CDE07E64BE5",
+    "flashedByAssistant":  false,
+    "reportPages":  6
+}
